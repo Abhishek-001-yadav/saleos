@@ -9,7 +9,12 @@
 </div>
 
 <div align="center">
-  <strong>Commerce that works with your language and stack</strong>
+  <strong>Saleos — an independently maintained fork of Saleor</strong>
+</div>
+
+<div align="center">
+  Maintained by <a href="https://github.com/Abhishek-001-yadav">Abhishek Yadav</a>
+  · <a href="https://github.com/Abhishek-001-yadav/saleos">GitHub repository</a>
 </div>
 
 <div align="center">
@@ -188,6 +193,6 @@ Get more details (e.g., how to run Saleor on your local machine) in our [Contrib
 
 Disclaimer: Everything you see here is open and free to use as long as you comply with the [license](./LICENSE). There are no hidden charges. We promise to do our best to fix bugs and improve the code.
 
-#### Crafted with ❤️ by [Saleor Commerce](https://saleor.io)
+#### Originally created by [Saleor Commerce](https://saleor.io)
 
-<hello@saleor.io>
+Project contact: <yadavabhishek42335@gmail.com>

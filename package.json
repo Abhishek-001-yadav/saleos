@@ -10,6 +10,12 @@
     "url": "https://github.com/Abhishek-001-yadav/saleos.git"
   },
   "author": "Saleor Commerce",
+  "contributors": [
+    {
+      "name": "Abhishek Yadav",
+      "url": "https://github.com/Abhishek-001-yadav"
+    }
+  ],
   "license": "BSD-3-Clause",
   "bugs": {
     "url": "https://github.com/Abhishek-001-yadav/saleos/issues"

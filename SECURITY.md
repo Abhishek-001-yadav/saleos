@@ -6,14 +6,14 @@
 If you believe you've found a security issue, please contact us through one of the following methods:
 
 - Using GitHub security advisories: https://github.com/Abhishek-001-yadav/saleos/security/advisories
-- Alternatively, through our mailing list: security@saleor.io
+- Alternatively, email the maintainer at: yadavabhishek42335@gmail.com
 
 Whichever method you choose, you will be credited as the reporter once the announcement is published.
 
 > [!WARNING]
-> **Fake websites may impersonate Saleor** and promise payment for vulnerability
+> **Fake websites may impersonate Saleos** and promise payment for vulnerability
 > reports. **Only submit reports through the official channels listed above**.
-> Saleor has not authorized any other website or third party to accept
+> Saleos has not authorized any other website or third party to accept
 > vulnerability reports or offer payments on its behalf.
 
 ## Guidelines
