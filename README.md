@@ -138,8 +138,6 @@ The `main` branch is the development version of Saleor and it may be unstable. T
 The current production-ready version is 3.x and you should use this version for all three components:
 
 - Saleor: <https://github.com/Abhishek-001-yadav/saleos/releases/>
-- Dashboard: <https://github.com/saleor/saleor-dashboard/releases/>
-- Storefront: <https://github.com/saleor/react-storefront/releases/>
 
 ### Saleor Cloud
 
