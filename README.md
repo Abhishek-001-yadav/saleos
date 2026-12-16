@@ -193,6 +193,5 @@ Get more details (e.g., how to run Saleor on your local machine) in our [Contrib
 
 Disclaimer: Everything you see here is open and free to use as long as you comply with the [license](./LICENSE). There are no hidden charges. We promise to do our best to fix bugs and improve the code.
 
-#### Originally created by [Saleor Commerce](https://saleor.io)
 
 Project contact: <yadavabhishek42335@gmail.com>
